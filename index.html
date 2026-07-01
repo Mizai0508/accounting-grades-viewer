@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>24会计4期末评分明细</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <section id="unlock" class="unlock">
+    <form id="unlockForm" class="unlock-card">
+      <p class="eyebrow">数据分析与处理 · 期末考试</p>
+      <h1>24会计4评分明细</h1>
+      <p>评分数据已加密，请输入访问密码。</p>
+      <label for="password">访问密码</label>
+      <input id="password" type="password" autocomplete="current-password" required>
+      <button type="submit">查看评分明细</button>
+      <p id="unlockError" class="unlock-error" role="alert"></p>
+    </form>
+  </section>
+
+  <div id="viewer" hidden>
+    <header>
+      <p class="eyebrow">数据分析与处理 · 期末考试</p>
+      <h1>24会计4评分明细</h1>
+      <p>加密只读成绩快照 · 可按姓名检索并展开各 Sheet 扣分点</p>
+    </header>
+    <main>
+      <section class="toolbar">
+        <label for="search">查找学生</label>
+        <input id="search" type="search" placeholder="输入姓名">
+        <span id="count">正在载入……</span>
+      </section>
+      <section id="results" aria-live="polite"></section>
+    </main>
+  </div>
+
+  <template id="studentTemplate">
+    <article class="student-card">
+      <div class="student-head">
+        <div>
+          <span class="paper"></span>
+          <h2 class="student-name"></h2>
+        </div>
+        <div class="total"><strong></strong><span>分</span></div>
+      </div>
+      <p class="comment"></p>
+      <div class="sheets"></div>
+    </article>
+  </template>
+  <script src="viewer.js"></script>
+</body>
+</html>
