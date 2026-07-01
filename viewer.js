@@ -22,6 +22,7 @@ async function unlockViewer(event) {
     const plaintext = await decryptPayload(payload, passwordInput.value);
     records = JSON.parse(plaintext);
     passwordInput.value = "";
+    unlockError.textContent = "";
     unlock.hidden = true;
     viewer.hidden = false;
     render();
